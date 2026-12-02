@@ -2,7 +2,7 @@
 
 **一个带你从零建站、设计 UI，也能优化已有官网和管理后台的 AI Skill。** 只有想法，就从问需求开始。已有网站、设计稿或源码，就从卡住的地方接着做。
 
-[一句话启动](#一句话启动) · [八种网页版式](references/layout-patterns.md) · [官网 UI 设计实例](#桂小递官网设计实例) · [从零做网站](#从零做网站) · [评审或改版](#评审或改版已有网站) · [优化已有后台](#优化已有后台) · [16 个动效](#试试页面上的动效) · [下载完整技能](https://github.com/suhao1314/web-product-delivery/releases/latest/download/web-product-delivery.zip) · [English](README.en.md)
+[一句话启动](#一句话启动) · [八种网页版式](references/layout-patterns.md) · [官网 UI 设计实例](#桂小递官网设计实例) · [从零做网站](#从零做网站) · [评审或改版](#评审或改版已有网站) · [优化已有后台](#优化已有后台) · [16+14 个动效](#试试页面上的动效) · [下载完整技能](https://github.com/suhao1314/web-product-delivery/releases/latest/download/web-product-delivery.zip) · [English](README.en.md)
 
 ## 直接安装这一个 Skill
 
@@ -86,7 +86,9 @@ git -C .agents/skills/web-product-delivery pull --ff-only
 
 ## 试试页面上的动效
 
-安装后用浏览器打开包内的 [16 个离线动效](assets/motion-lab/index.html)。移动鼠标看聚光和 3D 倾斜，触发边缘流光，再上下滚动试滚动叙事。包内图谱逐项写了适用页面、触发方式、移动端表现和验收动作。[动效图谱](references/motion-patterns.md) · [开发与验收](references/motion.md)
+安装后用浏览器打开包内的 [16 个离线动效](assets/motion-lab/index.html)。移动鼠标看聚光和 3D 倾斜，触发边缘流光，再上下滚动试滚动叙事。
+
+另外 14 项补充效果——极光网格、玻璃卡、渐变字、Dock、指针跟随、阅读进度、页面转场、骨架、纸屑、SVG 微交互、数字翻牌、分段高亮、立体翻面、交错网格（Bento）——按[动效图谱](references/motion-patterns.md#十四项补充动效)实施。新站和整体改版默认把这 16 种加 14 项里能用的都装上并逐个优化，不要因为“克制、少而精”自行砍掉；必须有减少动效时的静态终态，并保证手机不卡。[开发与验收](references/motion.md)
 
 ## 遇到其他问题
 

@@ -2,7 +2,7 @@
 
 **One AI skill for website building, UI design, and improving existing websites or dashboards.** Start with an idea, URL, mockup, or codebase. The skill asks focused questions and works from your current stage. The guides and demos are in Chinese.
 
-[Start with one request](#start-with-one-request) · [Eight layout patterns](references/layout-patterns.md) · [Design in practice](#design-in-practice) · [Build your first website](#build-your-first-website) · [Review or redesign a site](#review-or-redesign-a-site) · [Improve an admin app](#improve-an-existing-admin-app) · [Try 16 motion effects](#try-16-motion-effects) · [Download the skill](https://github.com/suhao1314/web-product-delivery/releases/latest/download/web-product-delivery.zip) · [中文](README.md)
+[Start with one request](#start-with-one-request) · [Eight layout patterns](references/layout-patterns.md) · [Design in practice](#design-in-practice) · [Build your first website](#build-your-first-website) · [Review or redesign a site](#review-or-redesign-a-site) · [Improve an admin app](#improve-an-existing-admin-app) · [Try 16+14 motion effects](#try-16-motion-effects) · [Download the skill](https://github.com/suhao1314/web-product-delivery/releases/latest/download/web-product-delivery.zip) · [中文](README.md)
 
 ## Install this skill
 
@@ -83,7 +83,9 @@ To practise with fictional records, open the bundled [offline review demo](examp
 
 ## Try 16 motion effects
 
-Open the bundled [motion lab](assets/motion-lab/index.html) in a browser. Try spotlight, border beam, 3D tilt, and scroll-driven storytelling. The catalog covers where to use each effect, how it responds on touch screens, and what to check when shipping it. [Motion catalog](references/motion-patterns.md) · [Implementation and verification](references/motion.md)
+Open the bundled [motion lab](assets/motion-lab/index.html) in a browser. Try spotlight, border beam, 3D tilt, and scroll-driven storytelling. The lab covers the original 16 effects.
+
+The additional 14 — aurora grid, glass frame, gradient text, dock, cursor follower, scroll progress, page transition, skeleton, confetti, SVG micro-interactions, digit flip, segment highlight, card flip, and bento grid — are specified in the [motion catalog](references/motion-patterns.md#十四项补充动效). New sites and full redesigns should install every item that fits the page, then refine each one; do not drop them in the name of restraint. Every effect needs a static state under `prefers-reduced-motion`, and the page must stay usable on a phone. [Implementation and verification](references/motion.md)
 
 ## Other tasks
 

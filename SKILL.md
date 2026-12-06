@@ -33,7 +33,7 @@ description: 从零做网站、官网、H5 和管理后台，也适用于已有�
 完整调度和各 Skill 的共用规则见 [Skill 调度总图](https://github.com/suhao1314/ai-skill-index/blob/main/skill调度总图.md)。本 Skill 的四步确认、两端图片和动效默认清单不因接力而改变。
 
 1. 还没判断值不值得做时，先走[想法验证](https://github.com/suhao1314/product-idea-validation)，把它的一页结论带回这里再进入需求确认。
-2. 网站要对外获客或写宣传，走[账号运营](https://github.com/suhao1314/platform-account-operations)和[文案撰写](https://github.com/suhao1314/chinese-copywriting)；报价和接单口径走创业指导（尚未建仓，见索引）。
+2. 网站要对外获客或写宣传，走[账号运营](https://github.com/suhao1314/platform-account-operations)和[文案撰写](https://github.com/suhao1314/chinese-copywriting)；报价和接单口径走[创业指导](https://github.com/suhao1314/startup-advisory)。
 3. 要办软著，等有真实源码和确定版本后走[软件著作权登记](https://github.com/suhao1314/software-copyright-registration)，不要用设计稿代替源码。
 4. 独立的微信小程序任务走[微信小程序](https://github.com/suhao1314/wechat-miniprogram-skills)，不要用本 Skill 的网站四步代替。
 5. **素材按共用规则。** 开发方案确认后、制作正式素材前，列出每一屏要用的图片、头像、Logo、界面截图和文案来源，缺的先向用户提补法。用户评价、头像、合作方 Logo、数据必须真实；没有就不放或明确标示意，不用姓氏圆圈头像或纯色块充数。见[共用规则](https://github.com/suhao1314/ai-skill-index/blob/main/skill调度总图.md#共用规则定稿后列清单缺料先提补法只用真实素材)。

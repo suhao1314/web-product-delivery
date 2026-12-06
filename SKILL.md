@@ -28,6 +28,16 @@ description: 从零做网站、官网、H5 和管理后台，也适用于已有�
 | 已有设计、方案、源码或半成品 | 新任务询问本轮需求。继续同一任务时用[进度与确认记录](references/project-workflow.md#跨对话怎么接着做)回读仍适用的用户答复，从最早缺确认的步骤继续。 |
 | 只想听意见或查证据 | 先问清要看的对象、场景与期望，确认后按[用户路径](references/journey.md)做所委托的评审。 |
 
+## 和其他 Skill 怎么接力
+
+完整调度和各 Skill 的共用规则见 [Skill 调度总图](https://github.com/suhao1314/ai-skill-index/blob/main/skill调度总图.md)。本 Skill 的四步确认、两端图片和动效默认清单不因接力而改变。
+
+1. 还没判断值不值得做时，先走[想法验证](https://github.com/suhao1314/product-idea-validation)，把它的一页结论带回这里再进入需求确认。
+2. 网站要对外获客或写宣传，走[账号运营](https://github.com/suhao1314/platform-account-operations)和[文案撰写](https://github.com/suhao1314/chinese-copywriting)；报价和接单口径走创业指导（尚未建仓，见索引）。
+3. 要办软著，等有真实源码和确定版本后走[软件著作权登记](https://github.com/suhao1314/software-copyright-registration)，不要用设计稿代替源码。
+4. 独立的微信小程序任务走[微信小程序](https://github.com/suhao1314/wechat-miniprogram-skills)，不要用本 Skill 的网站四步代替。
+5. **素材按共用规则。** 开发方案确认后、制作正式素材前，列出每一屏要用的图片、头像、Logo、界面截图和文案来源，缺的先向用户提补法。用户评价、头像、合作方 Logo、数据必须真实；没有就不放或明确标示意，不用姓氏圆圈头像或纯色块充数。见[共用规则](https://github.com/suhao1314/ai-skill-index/blob/main/skill调度总图.md#共用规则定稿后列清单缺料先提补法只用真实素材)。
+
 ## 主动选用和验证
 
 以下做法服务于当前阶段。按用户已确认的步骤执行。
@@ -42,7 +52,7 @@ description: 从零做网站、官网、H5 和管理后台，也适用于已有�
 
 ## 动效默认全装，能用就用
 
-新站和整体改版把[十六种常见高级动效](references/motion-patterns.md#十六种可操作动效)和[十四项补充效果](references/motion-patterns.md#十四项补充动效)作为默认清单。对照当前页面结构，能用的就装上并逐个优化，不要因为“克制、少而精”自行砍掉。没有对应结构的可以不用（没有金额就不用翻牌，没有列表进详情就不用共享转场）。后台办事区优先保证读写稳定，装饰性循环让位于操作反馈。每项必须提供系统减少动效时的静态终态，并保证手机不卡。用户不必再单独强调这些效果。[动效选型与验收](references/motion.md)
+新站和整体改版把[十六种常见高级动效](references/motion-patterns.md#十六种可操作动效)和[十四项补充效果](references/motion-patterns.md#十四项补充动效)作为默认清单。对照当前页面结构，能用的就装上并逐个优化，不要因为“克制、少而精”自行砍掉。没有对应结构的可以不用（没有金额就不用翻牌，没有列表进详情就不用共享转场）。后台办事区优先保证读写稳定，装饰性循环让位于操作反馈。每项必须提供系统减少动效时的静态终态，并保证手机不卡。任何闪烁每秒不超过 3 次，减少动效时也不能把闪烁留着（[WCAG 2.3.1](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html)）。用户不必再单独强调这些效果。[动效选型与验收](references/motion.md)
 
 需要定[标签页图标和标题](references/site-identity.md)时，在两端审图中确认其视觉方向，正式素材在开发方案获准后制作或接入。标题按用户指定或页面用途拟定，涉及新站名、品牌时和用户商量。发布前从首页和内页验。
 

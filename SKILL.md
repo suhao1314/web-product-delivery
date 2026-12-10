@@ -37,6 +37,7 @@ description: 从零做网站、官网、H5 和管理后台，也适用于已有�
 3. 要办软著，等有真实源码和确定版本后走[软件著作权登记](https://github.com/suhao1314/software-copyright-registration)，不要用设计稿代替源码。
 4. 独立的微信小程序任务走[微信小程序](https://github.com/suhao1314/wechat-miniprogram-skills)，不要用本 Skill 的网站四步代替。
 5. **素材按共用规则。** 开发方案确认后、制作正式素材前，列出每一屏要用的图片、头像、Logo、界面截图和文案来源，缺的先向用户提补法。用户评价、头像、合作方 Logo、数据必须真实；没有就不放或明确标示意，不用姓氏圆圈头像或纯色块充数。见[共用规则](https://github.com/suhao1314/ai-skill-index/blob/main/skill调度总图.md#共用规则定稿后列清单缺料先提补法只用真实素材)。
+6. 玻璃、同心圆角、配色比例、原位缩放这类跨网站、小程序、App 共用的界面做法，以[界面质感与动效](https://github.com/suhao1314/interface-craft)为准；本 Skill 的 16 种 + 14 项默认动效清单照旧全部装上。要做手机 App 走 [APP 开发与上架](https://github.com/suhao1314/app-delivery)。
 
 ## 主动选用和验证
 

@@ -1,6 +1,6 @@
 interface:
   display_name: "网站搭建与改版"
-  short_description: "先问需求并确认，交电脑与手机 UI 图片，等开发方案确认后再做网站或修改。"
-  default_prompt: "用 $web-product-delivery 帮我做网站或修改。先向我提问并确认需求，再交电脑端和手机端各一张 PNG/JPG 设计图。两套图我确认后出开发方案，我明确确认这份方案后再开始做。"
+  short_description: "明确小修直接在本地修改和测试，新建或大改分步确认，发布另授权"
+  default_prompt: "用 $web-product-delivery 处理这个网站任务。明确的小修直接改和测试，新建或大改先确认需求、两端设计图和开发方案，上线另授权。"
 policy:
   allow_implicit_invocation: true

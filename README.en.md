@@ -30,13 +30,13 @@ Back up local edits and review changes before updating. For a ZIP install, unpac
 
 > Use $web-product-delivery for my website. Ask me to confirm the requirements first. Deliver a desktop PNG/JPG and a mobile PNG/JPG UI image. After I approve both, present the development plan. Begin only after I explicitly approve that plan.
 
-Every new task begins with questions and requirements confirmation. Any website change, including a small fix, requires the desktop and phone UI images and then an explicitly approved implementation plan. The bundled guide covers [eight layout patterns](references/layout-patterns.md) and the [ordered workflow](references/project-workflow.md#网站开发四步).
+For a clear local fix, reproduce the problem, make the targeted change and verify it. For new builds and major changes, confirm the scope, both desktop and phone PNG/JPG previews and then the implementation plan before development. Deployment needs separate approval. See [workflow](references/project-workflow.md) and [layouts](references/layout-patterns.md).
 
 ## Start with what you have
 
 - **An idea.** Confirm the scope after questions, approve both desktop and mobile PNG/JPG design images, then explicitly approve the development plan.
 - **A URL or screenshot.** Clarify which scenario to review and what result the user expects. Inspect and report within that scope.
-- **An existing site or mockup.** Ask about the current task. Any actual edit still goes through UI image review and specific plan approval.
+- **An existing site or mockup.** Apply clear, limited fixes locally and retest. Use the full design approval process for a redesign.
 
 An assistant that discovers skills can use these requests directly. To invoke it explicitly, start with `$web-product-delivery`. [Skill entry point](SKILL.md)
 
@@ -67,14 +67,14 @@ At a 390-pixel browser width we followed the product detail link, checked both p
 
 ## Review or redesign a site
 
-Ask about the user's issue, confirm the scope, and then follow the original path. Any change needs both UI design images and the later development plan approved. A small fix can annotate the affected states on the existing desktop and mobile interface. Compare the same entry point, data, role, and viewport after implementing the approved plan. [User journey review](references/journey.md) · [Redesign checks](references/visual-direction-and-change-control.md)
+Recheck the same entry point, data, role and viewport. Restore intended behavior directly for clear local fixes. Use the design and plan review stages for a major change. [Review](references/journey.md) · [Redesign](references/visual-direction-and-change-control.md)
 
 ## Improve an existing admin app
 
-> Use $web-product-delivery on this admin app. On a phone, the campus filter disappears when a reviewer closes a merchant application. Ask what should remain, then show desktop and mobile PNG/JPG designs. Present a plan after image approval and wait for my plan approval before making changes.
+> Use $web-product-delivery to fix the campus filter that disappears when a reviewer returns from the details view. Keep the existing design. Test on a phone viewport.
 
 1. Open the maintained project and identify the usual entry point, reviewer role, and failing step. Repeat the task with a fixed viewport and filters.
-2. After both image and plan approvals, restore the selected campus and focus. Check that switching campus clears the previous selection. Use separate test records to verify scope. [Admin workflows](references/admin.md) · [Drafts and recovery](references/convenience.md)
+2. Restore the selected campus and focus. Check that switching campus clears the previous selection. Use separate test records to verify scope. [Admin workflows](references/admin.md) · [Drafts and recovery](references/convenience.md)
 3. In the actual application's authorized test environment, repeat the same path from campus selection to the next application. Verify the active filter, focus, permission checks, and saved decision. [Ownership and exceptions](references/admin-ownership.md) · [Journey review](references/journey.md)
 
 To practise with fictional records, open the bundled [offline review demo](examples/review-queue.html). Select 松林校区, open a record, and choose 返回申请列表（取消） to return. Check the active filter and focused record. Confirm a decision and see which record opens next. Refresh to start again.
